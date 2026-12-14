@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv*/
+
+# Executable: publish it in Releases, not in the repository
+build/
+dist/
+*.spec
+*.exe
+
+# Windows shortcut: contains local paths
+*.lnk
+
+# Disk images and recovered files: may contain personal data
+*.img
+*.dd
+*.iso
+*.raw
+*.bin
+recovered*/
+recovery_log.csv
+scan.json
+*.xlsx
